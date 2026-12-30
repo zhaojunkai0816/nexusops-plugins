@@ -51,8 +51,10 @@
 | better-architecture | [verification.md](skills/better-architecture/references/verification.md) | 运行时证据模型、触发测试、行为评测与验证安全边界 | 运行时验证与行为评测 |
 | better-architecture | [harness-workflow.md](skills/better-architecture/references/harness-workflow.md) | 整体 Harness 的创建/优化流程、范围判定、授权门禁与输出契约 | 整套 Harness 或跨组件创建、优化 |
 | better-skill | [design-criteria.md](skills/better-skill/references/design-criteria.md) | 职责拆分、Owner、触发、references/scripts 准入、自由度与工作流模式 | 判断职责、触发边界与结构选型 |
-| better-skill | [authoring-workflow.md](skills/better-skill/references/authoring-workflow.md) | description 硬口径、正文骨架、reference 边界、scripts/assets、改写保护与验证 | 创建、改写、验收 |
+| better-skill | [examples.md](skills/better-skill/references/examples.md) | 四类 Skill 完整正例、官方皮堆砌与编造等反例、句子级改写对照 | 拿不准详略与写法时对照 |
+| better-skill | [evaluation.md](skills/better-skill/references/evaluation.md) | Eval 用例格式、对照实验、Grader 协议、盲测、触发优化与迭代记录 | 跑评估、评分与迭代时读 |
 | better-skill | [review-cases.md](skills/better-skill/references/review-cases.md) | Skill 设计典型错误判例 | 排错与判断校准 |
+| better-command | [examples.md](skills/better-command/references/examples.md) | Command 正文模板、参数与授权点写法、句子改写、审查判例 | 编写或审查 Command 时读 |
 | better-agent | [agent-contract.md](skills/better-agent/references/agent-contract.md) | Agent 角色契约、输入输出、停止条件、写作要点与试派 | 编写或评审 Agent 契约 |
 | better-agent | [review-cases.md](skills/better-agent/references/review-cases.md) | Agent 设计典型失败案例 | 排查 Agent 设计问题 |
 | better-hook | [design.md](skills/better-hook/references/design.md) | Hook 机制选择、最小架构、事件与 matcher 设计、写作要点 | 设计 Hook |

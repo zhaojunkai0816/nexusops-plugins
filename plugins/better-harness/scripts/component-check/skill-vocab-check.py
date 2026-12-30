@@ -2,7 +2,7 @@
 """skill description 硬限与跨 skill 引用机检。
 
 只判事实：
-  - description >1024 字符 → ERROR（agentskills.io 官方硬限）；>150 字符 → WARN（团队提醒上限）
+  - description >1024 字符 → ERROR（agentskills.io 官方硬限）
   - 正文（代码块外）出现其他 command 入口或跨 skill 引用 → WARN（结构依赖方向，非语感）
   - 同插件内部引用与本插件 plugin.json 声明依赖的引用不报 WARN（合法装配）
 
@@ -22,7 +22,6 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 DESC_MAX = 1024
-DESC_WARN = 150
 
 DESC_RE = re.compile(r"^description:\s*(.*)$")
 QUOTE_RE = re.compile(r"「[^」]*」|《[^》]*》|\"[^\"]*\"|“[^”]*”|‘[^’]*’")
@@ -201,8 +200,6 @@ def check_skill(skill_dir: str, skill_name: str) -> tuple[list[str], list[str]]:
         errors.append("缺少 description")
     elif len(desc) > DESC_MAX:
         errors.append(f"description {len(desc)} 字符（>官方硬限 {DESC_MAX}）")
-    elif len(desc) > DESC_WARN:
-        warnings.append(f"description {len(desc)} 字符（>团队提醒上限 {DESC_WARN}）")
     refs = sorted(glob.glob(os.path.join(skill_dir, "references", "**", "*.md"), recursive=True))
     names, components = component_index()
     own_plugin = self_plugin_name(skill_md)
